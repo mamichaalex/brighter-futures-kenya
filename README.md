@@ -53,7 +53,7 @@ For book donations, partnerships or questions, please contact:
 
 **Brighter Futures Kenya**  
 Kawangware, Nairobi, Kenya  
-Email: [Add an official project email address]
+Email: brighterfuturefrombooks@gmail.com
 
 ---
 
