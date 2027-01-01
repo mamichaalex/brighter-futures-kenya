@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Brighter Futures Kenya logo</title><desc id="desc">An open green book with golden pages, a rising sun and three people representing learning and opportunity.</desc>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7d56b"/><stop offset="1" stop-color="#d89a25"/></linearGradient></defs>
+<circle cx="300" cy="270" r="205" fill="#f5f2e8"/>
+<path d="M300 92a145 145 0 0 1 145 145H300z" fill="url(#gold)"/>
+<path d="M300 92a145 145 0 0 0-145 145h145z" fill="#e8b94d"/>
+<path d="M300 210c-50-42-112-48-172-22v190c60-26 122-20 172 22 50-42 112-48 172-22V188c-60-26-122-20-172 22z" fill="#176b4b" stroke="#104b37" stroke-width="12" stroke-linejoin="round"/>
+<path d="M300 210v190" stroke="#f8f2df" stroke-width="10"/>
+<path d="M155 230c45-16 91-10 125 13v116c-34-23-80-29-125-13zM445 230c-45-16-91-10-125 13v116c34-23 80-29 125-13z" fill="#fff8e7"/>
+<g fill="#d7a12e"><circle cx="230" cy="168" r="17"/><circle cx="300" cy="137" r="20"/><circle cx="370" cy="168" r="17"/></g>
+<g fill="#176b4b"><circle cx="250" cy="270" r="17"/><circle cx="300" cy="248" r="20"/><circle cx="350" cy="270" r="17"/></g>
+<path d="M220 323q30-48 60 0M270 323q30-58 60 0M320 323q30-48 60 0" fill="none" stroke="#176b4b" stroke-width="17" stroke-linecap="round"/>
+<text x="300" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#15583f">BRIGHTER FUTURES</text>
+<text x="300" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="8" fill="#c28b24">KENYA</text>
+</svg>
